@@ -1026,16 +1026,33 @@ body.home .pill--overlay.is-stuck{position:fixed;animation:slideDown .4s ease}
 /* contact bar sits under the photo so it never covers the watermark lettering */
 .reach__panel{margin-top:40px}
 
-/* ---------- reviews CTA (honest empty-state) ---------- */
-.tbox__cta{text-align:center;padding:56px 30px 60px;max-width:680px;margin:0 auto}
-.tbox__cta-ic{width:66px;height:66px;border-radius:50%;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;margin:0 auto 24px}
-.tbox__cta-ic svg{width:32px;height:32px}
-.tbox__cta h2{color:#fff;font-size:34px;font-weight:800;margin-bottom:16px;padding:0}
-.tbox__cta p{color:#d9dde4;font-size:15.5px;line-height:1.75;margin-bottom:30px}
-.tbox__cta-row{display:flex;gap:26px;align-items:center;justify-content:center;flex-wrap:wrap}
-.tbox__link{color:#fff;font-weight:600;font-size:14.5px;border-bottom:1px solid rgba(255,255,255,.4);padding-bottom:2px;transition:border-color .25s}
-.tbox__link:hover{border-color:#fff}
-@media (max-width:620px){.tbox__cta h2{font-size:27px}.tbox__cta{padding:40px 20px 46px}}
+/* ---------- reviews band (testimonial + Google card) ---------- */
+.revband{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;
+  background:radial-gradient(circle at 100% 0%,rgba(237,113,43,.16),transparent 42%),var(--navy);
+  border-radius:var(--radius);padding:52px 54px}
+.revband__left .tag{background:var(--red)}
+.revband__left h2{color:#fff;font-size:33px;font-weight:800;line-height:1.18;margin-bottom:16px;max-width:440px}
+.revband__left p{color:#cfd4dc;font-size:15px;line-height:1.75;margin-bottom:28px;max-width:430px}
+.revband__actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.revband__link{color:#fff;font-weight:600;font-size:14.5px;border-bottom:1px solid rgba(255,255,255,.4);padding-bottom:2px;transition:border-color .25s}
+.revband__link:hover{border-color:#fff}
+.revband__card{display:block;background:#fff;border-radius:16px;padding:30px 32px 28px;box-shadow:0 24px 50px rgba(0,0,0,.28);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.revband__card:hover{transform:translateY(-5px);box-shadow:0 30px 60px rgba(0,0,0,.34)}
+.revband__g{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.revband__g-logo{width:46px;height:46px;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center}
+.revband__g-logo svg{width:26px;height:26px}
+.revband__g b{display:block;font-family:var(--head);font-size:16px;color:var(--ink);font-weight:700}
+.revband__g small{color:var(--muted);font-size:12.5px}
+.revband__stars{color:#fbbc05;font-size:19px;letter-spacing:2px;margin-bottom:14px}
+.revband__quote{font-size:15px;line-height:1.7;color:var(--text);margin-bottom:22px}
+.revband__cta{display:inline-flex;align-items:center;gap:8px;font-family:var(--head);font-weight:700;font-size:14px;color:var(--red)}
+.revband__cta svg{width:15px;height:15px;transition:transform .25s}
+.revband__card:hover .revband__cta svg{transform:translate(3px,-3px)}
+@media (max-width:860px){
+  .revband{grid-template-columns:1fr;gap:34px;padding:40px 30px}
+  .revband__left h2{font-size:28px;max-width:none}
+}
+@media (max-width:620px){.revband{padding:32px 22px}.revband__left h2{font-size:25px}}
 
 /* ---------- sticky mobile call/quote bar (conversion) ---------- */
 .mobile-cta{display:none}
