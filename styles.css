@@ -90,7 +90,7 @@ ul{margin:0;padding:0;list-style:none}
 .topbar{background:#fff;position:relative;z-index:30}
 .topbar .container{display:flex;align-items:center;gap:44px;padding-top:12px;padding-bottom:12px}
 .topbar .logo{margin-right:auto}
-.topbar .logo img{height:36px;width:auto}
+.topbar .logo img{height:44px;width:auto}
 .info{display:flex;align-items:center;gap:12px}
 .info .icon-circle{width:40px;height:40px}
 .info .icon-circle svg{width:18px;height:18px}
@@ -122,7 +122,7 @@ ul{margin:0;padding:0;list-style:none}
 /* floating pill header */
 .pill{position:relative;z-index:40;padding-top:12px}
 .pill__inner{background:#fff;border-radius:999px;box-shadow:0 12px 34px rgba(43,46,51,.14);display:flex;align-items:center;gap:26px;padding:8px 8px 8px 22px}
-.pill .logo img{height:32px;width:auto}
+.pill .logo img{height:42px;width:auto}
 .pill .nav{margin-right:auto}
 .pill__call{display:flex;align-items:center;gap:10px}
 .pill__call .icon-circle{width:40px;height:40px}
@@ -142,7 +142,7 @@ body.home .pill--overlay.is-stuck{position:fixed;animation:slideDown .4s ease}
 .mnav.is-open{display:block}
 .mnav__panel{position:absolute;top:12px;left:12px;right:12px;background:#fff;border-radius:22px;padding:18px 22px 24px;box-shadow:var(--shadow)}
 .mnav__top{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
-.mnav__top img{height:30px}
+.mnav__top img{height:40px}
 .mnav__close{width:40px;height:40px;border-radius:50%;border:0;background:var(--soft);color:var(--ink);font-size:22px;cursor:pointer}
 .mnav a.l{display:block;font-family:var(--head);font-weight:700;font-size:19px;color:var(--ink);padding:13px 2px;border-bottom:1px solid var(--line)}
 .mnav a.l.sub{padding-left:18px;font-size:16px;font-weight:600;color:var(--text)}
@@ -208,15 +208,23 @@ body.home .pill--overlay.is-stuck{position:fixed;animation:slideDown .4s ease}
 .stat-box--red{background:var(--orange-grad);background-size:220% auto;animation:ctaFlow 8s linear infinite}
 
 /* ---------- service cards (icon top-right, overlapping button) ---------- */
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 22px}
-.svc-card{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px 26px 50px;margin:30px 0 26px;transition:box-shadow .3s,transform .3s}
-.svc-card:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
-.svc-card .icon-circle{position:absolute;right:20px;top:-26px;width:66px;height:66px;box-shadow:0 0 0 6px #fff}
-.svc-card .icon-circle svg{width:30px;height:30px}
-.svc-card h3{font-weight:700;font-size:22px;padding-right:60px;padding-bottom:16px;border-bottom:1px solid var(--line);position:relative;margin-bottom:20px}
-.svc-card h3::after{content:"";position:absolute;left:0;bottom:-1px;width:60px;height:3px;border-radius:3px;background:var(--red)}
-.svc-card p{font-size:14px;line-height:1.75}
-.svc-card .btn{position:absolute;right:20px;bottom:-22px}
+/* photo-led service cards (real job photos, not templated icon cards) */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 24px}
+.svc-card{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .3s,transform .3s,border-color .3s}
+.svc-card:hover{box-shadow:var(--shadow);transform:translateY(-5px);border-color:#f0d6c3}
+.svc-card__media{position:relative;aspect-ratio:16/11;overflow:hidden}
+.svc-card__media img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.svc-card:hover .svc-card__media img{transform:scale(1.06)}
+.svc-card__media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(34,37,41,0) 55%,rgba(34,37,41,.5) 100%)}
+.svc-card__ic{position:absolute;left:16px;bottom:16px;z-index:2;width:44px;height:44px;border-radius:12px;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(237,113,43,.4)}
+.svc-card__ic svg{width:22px;height:22px}
+.svc-card__body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.svc-card__body h3{font-weight:700;font-size:20px;margin-bottom:10px}
+.svc-card__body p{font-size:14px;line-height:1.7;color:var(--text);margin-bottom:18px}
+.svc-card__link{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-family:var(--head);font-weight:700;font-size:14px;color:var(--ink);transition:gap .25s,color .25s}
+.svc-card__link svg{width:16px;height:16px;color:var(--red);transition:transform .25s}
+.svc-card:hover .svc-card__link{color:var(--red)}
+.svc-card:hover .svc-card__link svg{transform:translateX(4px)}
 
 /* ---------- big image panels ---------- */
 .panels{display:flex;flex-direction:column;gap:16px;margin-top:50px}
@@ -407,11 +415,11 @@ body.home .pill--overlay.is-stuck{position:fixed;animation:slideDown .4s ease}
 
 /* ---------- footer ---------- */
 .footer{background:#1a1c1f;color:#c9d3e6;padding-top:80px;font-size:14px}
-.footer__top{display:flex;justify-content:space-between;align-items:center;gap:30px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.12)}
-.footer__top img{height:50px;width:auto}
-.footer__cta{display:flex;align-items:center;gap:30px}
-.footer__cta h4{color:#fff;font-weight:600;font-size:18px;line-height:1.4;text-align:right}
-.footer__pill{display:flex;align-items:center;justify-content:space-between;gap:30px;background:#fff;border-radius:999px;padding:6px 6px 6px 22px;min-width:400px;color:var(--ink);font-size:15px;font-weight:500}
+.footer__top{display:flex;justify-content:space-between;align-items:center;gap:30px 40px;flex-wrap:wrap;padding-bottom:46px;border-bottom:1px solid rgba(255,255,255,.12)}
+.footer__top img{height:70px;width:auto}
+.footer__cta{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.footer__cta h4{color:#fff;font-weight:600;font-size:18px;line-height:1.4;text-align:right;white-space:nowrap}
+.footer__pill{display:inline-flex;align-items:center;justify-content:space-between;gap:20px;background:#fff;border-radius:999px;padding:6px 6px 6px 22px;color:var(--ink);font-size:15px;font-weight:600;white-space:nowrap}
 .footer__pill i{width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center}
 .footer__pill svg{width:16px;height:16px}
 .footer__grid{display:grid;grid-template-columns:1fr 1fr 1fr}
