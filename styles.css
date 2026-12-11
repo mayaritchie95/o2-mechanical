@@ -89,8 +89,9 @@ ul{margin:0;padding:0;list-style:none}
 /* ---------- header ---------- */
 .topbar{background:#fff;position:relative;z-index:30}
 .topbar .container{display:flex;align-items:center;gap:44px;padding-top:12px;padding-bottom:12px}
-.topbar .logo{margin-right:auto}
-.topbar .logo img{height:44px;width:auto}
+.topbar{padding:6px 0}
+.topbar .logo{margin-right:auto;display:flex;align-items:center}
+.topbar .logo img{height:54px;width:auto;display:block}
 .info{display:flex;align-items:center;gap:12px}
 .info .icon-circle{width:40px;height:40px}
 .info .icon-circle svg{width:18px;height:18px}
@@ -121,8 +122,9 @@ ul{margin:0;padding:0;list-style:none}
 
 /* floating pill header */
 .pill{position:relative;z-index:40;padding-top:12px}
-.pill__inner{background:#fff;border-radius:999px;box-shadow:0 12px 34px rgba(43,46,51,.14);display:flex;align-items:center;gap:26px;padding:8px 8px 8px 22px}
-.pill .logo img{height:42px;width:auto}
+.pill__inner{background:#fff;border-radius:999px;box-shadow:0 12px 34px rgba(43,46,51,.14);display:flex;align-items:center;gap:24px;padding:7px 7px 7px 24px}
+.pill .logo{display:flex;align-items:center}
+.pill .logo img{height:50px;width:auto;display:block}
 .pill .nav{margin-right:auto}
 .pill__call{display:flex;align-items:center;gap:10px}
 .pill__call .icon-circle{width:40px;height:40px}
@@ -290,15 +292,7 @@ body.home .pill--overlay.is-stuck{position:fixed;animation:slideDown .4s ease}
 .call-pill svg{width:17px;height:17px}
 .ready .btn{border-radius:0 0 14px 14px}
 .ready .btn.btn--rounded{border-radius:999px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr)}
-.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 30px 32px;margin-right:-1px}
-.step:nth-child(3){margin-top:0;padding-bottom:44px}
-.step .tag{margin-bottom:0;font-size:12px}
-.step .icon-circle{position:absolute;right:-26px;top:76px;width:50px;height:50px;background:var(--blue);z-index:2;box-shadow:0 0 0 5px #fff}
-.step:last-child .icon-circle{right:auto;left:-26px;display:none}
-.step .icon-circle svg{width:22px;height:22px}
-.step h3{font-weight:700;font-size:22px;margin:66px 0 12px}
-.step p{font-size:13.5px}
+/* .step styling consolidated in the "upgraded process steps" block below */
 
 /* ---------- projects slider ---------- */
 .projects .sec-head{margin-bottom:40px}
@@ -879,11 +873,6 @@ body.home .pill--overlay.is-stuck{position:fixed;animation:slideDown .4s ease}
 .promise h3{font-size:19px;line-height:1.3}
 .trust__body{padding-bottom:160px}
 
-/* process steps: title rides alongside the connector icon */
-.step{padding:24px 28px 30px}
-.step h3{margin:44px 0 10px;font-size:21px}
-.step .icon-circle{top:58px}
-.step:nth-child(3){padding-bottom:30px}
 
 /* projects: slides never clip their label */
 .track{padding-top:6px}
@@ -971,13 +960,10 @@ body.home .pill--overlay.is-stuck{position:fixed;animation:slideDown .4s ease}
 .promises-intro + .about{padding-top:70px}
 
 /* process steps: separate cards, each with its own icon inside the card */
-.steps{gap:20px}
-.step{margin-right:0;padding:24px 28px 30px}
+.step{margin-right:0}
 .step .icon-circle,
-.step:last-child .icon-circle{display:flex;position:static;width:56px;height:56px;margin:34px 0 0;
-  background:var(--blue);box-shadow:none;z-index:auto}
-.step .icon-circle svg{width:24px;height:24px}
-.step h3{margin:22px 0 10px}
+.step:last-child .icon-circle{display:flex;position:static;z-index:auto}
+.step .icon-circle svg{width:26px;height:26px}
 @media (max-width:980px){
   .step .icon-circle,.step:last-child .icon-circle{position:static;margin-top:28px}
   .step h3{margin-top:20px}
@@ -1025,6 +1011,26 @@ body.home .pill--overlay.is-stuck{position:fixed;animation:slideDown .4s ease}
 
 /* contact bar sits under the photo so it never covers the watermark lettering */
 .reach__panel{margin-top:40px}
+
+/* ---------- shared brand texture (echoes the logo halftone) ---------- */
+.dots-tex{position:relative}
+.dots-tex::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:radial-gradient(rgba(237,113,43,.14) 1.4px,transparent 1.4px);
+  background-size:18px 18px;-webkit-mask-image:radial-gradient(circle at 90% 8%,#000,transparent 55%);mask-image:radial-gradient(circle at 90% 8%,#000,transparent 55%)}
+.dots-tex > *{position:relative;z-index:1}
+
+/* ---------- upgraded process steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.step{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 28px 30px;margin:0;transition:transform .32s cubic-bezier(.2,.8,.2,1),box-shadow .32s,border-color .3s}
+.step::after{content:"";position:absolute;left:0;top:0;height:4px;width:0;background:var(--orange-grad);background-size:200% auto;transition:width .4s ease}
+.step:hover{transform:translateY(-7px);box-shadow:0 26px 50px rgba(43,46,51,.14);border-color:#f0d6c3}
+.step:hover::after{width:100%}
+.step .tag{margin-bottom:18px;font-size:12px}
+.step .icon-circle{position:static;width:58px;height:58px;background:var(--orange-grad);background-size:200% auto;box-shadow:0 12px 24px rgba(237,113,43,.32);margin-bottom:0}
+.step .icon-circle svg{width:26px;height:26px;color:#fff}
+.step:hover .icon-circle{animation:ctaFlow 6s linear infinite}
+.step h3{font-weight:700;font-size:20px;margin:20px 0 10px}
+.step p{font-size:14px;line-height:1.7;color:var(--text)}
 
 /* ---------- reviews band (testimonial + Google card) ---------- */
 .revwrap{position:relative;padding:90px 0 110px;overflow:hidden}
