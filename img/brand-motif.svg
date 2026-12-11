@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <!-- O2-inspired ring -->
+  <circle cx="340" cy="300" r="150" stroke="#ed712b" stroke-width="34" stroke-linecap="round" stroke-dasharray="760 180" transform="rotate(-18 340 300)"/>
+  <!-- halftone dot fade on the left, echoing the logo -->
+  <g fill="#7c7c7d">
+    <!-- generated dot grid, fading outward -->
+    <circle cx="150" cy="180" r="3"/><circle cx="178" cy="180" r="3.4"/><circle cx="206" cy="180" r="3.8"/><circle cx="234" cy="180" r="4.2"/>
+    <circle cx="136" cy="210" r="2.6"/><circle cx="164" cy="210" r="3.2"/><circle cx="192" cy="210" r="3.8"/><circle cx="220" cy="210" r="4.4"/><circle cx="248" cy="210" r="4.8"/>
+    <circle cx="124" cy="240" r="2.4"/><circle cx="152" cy="240" r="3"/><circle cx="180" cy="240" r="3.8"/><circle cx="208" cy="240" r="4.4"/><circle cx="236" cy="240" r="5"/>
+    <circle cx="116" cy="270" r="2.2"/><circle cx="144" cy="270" r="2.8"/><circle cx="172" cy="270" r="3.6"/><circle cx="200" cy="270" r="4.4"/><circle cx="228" cy="270" r="5.2"/>
+    <circle cx="112" cy="300" r="2"/><circle cx="140" cy="300" r="2.8"/><circle cx="168" cy="300" r="3.6"/><circle cx="196" cy="300" r="4.6"/><circle cx="224" cy="300" r="5.4"/>
+    <circle cx="116" cy="330" r="2.2"/><circle cx="144" cy="330" r="2.8"/><circle cx="172" cy="330" r="3.6"/><circle cx="200" cy="330" r="4.4"/><circle cx="228" cy="330" r="5.2"/>
+    <circle cx="124" cy="360" r="2.4"/><circle cx="152" cy="360" r="3"/><circle cx="180" cy="360" r="3.8"/><circle cx="208" cy="360" r="4.4"/><circle cx="236" cy="360" r="5"/>
+    <circle cx="136" cy="390" r="2.6"/><circle cx="164" cy="390" r="3.2"/><circle cx="192" cy="390" r="3.8"/><circle cx="220" cy="390" r="4.4"/><circle cx="248" cy="390" r="4.8"/>
+    <circle cx="150" cy="420" r="3"/><circle cx="178" cy="420" r="3.4"/><circle cx="206" cy="420" r="3.8"/><circle cx="234" cy="420" r="4.2"/>
+  </g>
+</svg>
