@@ -19,8 +19,7 @@
     function onScroll() {
       var y = window.scrollY;
       if (pill) {
-        if (isHome) pill.classList.toggle('is-stuck', y > 160);
-        else pill.classList.toggle('is-shown', y > 260);
+        pill.classList.toggle('is-stuck', y > 160);
       }
       if (top) top.classList.toggle('is-shown', y > 700);
     }
