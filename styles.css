@@ -43,7 +43,10 @@ ul{margin:0;padding:0;list-style:none}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
 /* ---------- small atoms ---------- */
-.tag{display:inline-block;background:var(--red);color:#fff;font-family:var(--body);font-weight:500;font-size:12.5px;line-height:1;padding:8px 15px;border-radius:999px;margin-bottom:18px}
+/* section eyebrow: no pill casing, O-mark instead of a dot */
+.tag{display:inline-flex;align-items:center;gap:9px;background:none;color:var(--red);font-family:var(--head);font-weight:700;
+  font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;line-height:1;padding:0;border-radius:0;margin-bottom:18px}
+.eyebrow-o{width:17px;height:17px;flex-shrink:0;display:block}
 .tag--blue{background:var(--blue)}
 .sec-title{font-weight:800;font-size:46px;line-height:1.12}
 .sec-title--sm{font-size:38px}
@@ -134,7 +137,7 @@ ul{margin:0;padding:0;list-style:none}
   box-shadow:0 10px 34px rgba(43,46,51,.1);display:flex;align-items:center;gap:22px;padding:10px 12px 10px 20px;width:100%;transition:background .3s ease,box-shadow .3s ease}
 .pill .logo{display:flex;align-items:center}
 .pill .logo img{height:44px;width:auto;display:block}
-.pill .nav{margin-right:auto}
+.pill .nav{margin:0 auto}
 /* nav links on the light pill are dark */
 .pill .nav > a,.pill .nav .dd > button{color:var(--ink)}
 .pill .nav > a:hover,.pill .nav .dd > button:hover{color:var(--red);background:rgba(237,113,43,.08)}
@@ -183,11 +186,10 @@ body.home{--pill-h:92px}
   padding-top:168px;padding-bottom:104px}
 /* --- text column --- */
 .hero__text{max-width:600px}
-.hero__eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:12.5px;
-  letter-spacing:.14em;text-transform:uppercase;color:var(--red);background:rgba(237,113,43,.08);
-  padding:8px 16px;border-radius:999px;margin-bottom:26px;
+.hero__eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:13px;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--red);background:none;padding:0;border-radius:0;margin-bottom:26px;
   opacity:0;animation:riseIn .5s .05s cubic-bezier(.2,.8,.2,1) both}
-.hero__eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--red)}
+.hero__eyebrow .eyebrow-o{width:20px;height:20px;flex-shrink:0}
 .hero h1{color:var(--ink);font-weight:800;font-size:60px;line-height:1.04;margin-bottom:24px;letter-spacing:-.8px;
   opacity:0;animation:riseIn .55s .12s cubic-bezier(.2,.8,.2,1) both}
 .hero h1 em{font-style:normal;color:var(--red)}
@@ -362,7 +364,10 @@ body.home{--pill-h:92px}
 .slide{position:relative;flex:0 0 70%;height:640px;border-radius:var(--radius);overflow:hidden;scroll-snap-align:start}
 .slide img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
 .slide:hover img{transform:scale(1.04)}
-.slide .tag{position:absolute;left:18px;top:18px;background:var(--blue);margin:0}
+/* tags that overlay photos keep a solid pill badge for legibility */
+.slide .tag,.tag--blue{background:var(--red);color:#fff;padding:7px 14px;border-radius:999px;letter-spacing:.04em;text-transform:none;font-weight:600}
+.slide .tag .eyebrow-o,.tag--blue .eyebrow-o{display:none}
+.slide .tag{position:absolute;left:18px;top:18px;margin:0}
 .slide__cap{position:absolute;left:0;right:0;bottom:0;padding:90px 30px 28px;background:linear-gradient(transparent,rgba(43,46,51,.88));display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
 .slide__cap h3{color:#fff;font-size:30px;font-weight:700}
 .slide__cap .go{width:52px;height:52px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0}
@@ -1015,9 +1020,9 @@ body.home{--pill-h:92px}
 .ring-wm{position:absolute;z-index:0;top:-40px;left:50%;transform:translateX(-50%);width:920px;height:920px;pointer-events:none;
   background:url(img/hero-rings.svg) no-repeat center/contain;opacity:.05}
 /* centered letter-spaced eyebrow with flanking rule */
-.eyebrow-c{display:inline-flex;align-items:center;gap:14px;font-family:var(--head);font-weight:700;font-size:12.5px;
+.eyebrow-c{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--head);font-weight:700;font-size:12.5px;
   letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:20px}
-.eyebrow-c::before{content:"";width:34px;height:1.5px;background:var(--red);opacity:.6}
+.eyebrow-c .eyebrow-o{width:19px;height:19px;flex-shrink:0}
 @media (max-width:620px){.ring-wm{width:600px;height:600px}}
 
 /* process steps: separate cards, each with its own icon inside the card */
