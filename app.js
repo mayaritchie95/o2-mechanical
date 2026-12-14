@@ -206,28 +206,8 @@
     els.forEach(function (el) { io.observe(el); });
   }
 
-  /* parallax: hero photo, watermark lettering */
-  function wireParallax() {
-    if (REDUCED) return;
-    var hero = $('.hero__bg');
-    var wms = $$('.wm');
-    var ticking = false;
-    function u() {
-      ticking = false;
-      var vh = window.innerHeight;
-      if (hero) hero.style.setProperty('--hy', Math.min(window.scrollY, vh) * 0.3 + 'px');
-      wms.forEach(function (w) {
-        var r = w.getBoundingClientRect();
-        if (r.bottom < 0 || r.top > vh) return;
-        var p = (r.top + r.height / 2 - vh / 2) / vh; // -1..1
-        var t = $('.wm__text', w), i = $('img', w);
-        if (t) t.style.setProperty('--py', p * 60 + 'px');
-        if (i) i.style.setProperty('--iy', p * -40 + 'px');
-      });
-    }
-    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(u); } }, { passive: true });
-    u();
-  }
+  /* parallax removed (hero__bg / watermark lettering no longer in markup) */
+  function wireParallax() { return; }
 
   /* subtle 3D tilt on cards (mouse only) */
   function wireTilt() {

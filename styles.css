@@ -206,8 +206,8 @@ body.home{--pill-h:92px}
 .hero__trust svg{width:17px;height:17px;color:var(--red)}
 /* --- media column --- */
 .hero__media{position:relative;opacity:0;animation:riseIn .36s .12s cubic-bezier(.2,.8,.2,1) both}
-.hero__ring{position:absolute;z-index:0;top:8px;right:4px;width:150px;height:150px;pointer-events:none;
-  background:url(img/ring.svg) no-repeat center/contain;opacity:.32}
+.hero__ring{position:absolute;z-index:0;top:-104px;right:-18px;width:132px;height:132px;pointer-events:none;
+  background:url(img/ring.svg) no-repeat center/contain;opacity:.42}
 .hero__frame{position:relative;z-index:1;border-radius:22px;overflow:hidden;aspect-ratio:4/5;
   box-shadow:0 34px 70px rgba(43,46,51,.2);border:6px solid #fff}
 .hero__frame img{width:100%;height:100%;object-fit:cover;animation:kenBurns 6s ease-out both}
@@ -312,18 +312,6 @@ body.home{--pill-h:92px}
 .panel__tab span{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--head);font-weight:600;font-size:16px;letter-spacing:.02em;white-space:nowrap;line-height:1}
 
 /* ---------- promise "coupons" ---------- */
-.offers__head{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:56px}
-.offers__head p{font-size:15px;color:var(--ink);margin-top:14px;max-width:520px}
-.offer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.offer{background:var(--soft-2);border:1px solid var(--line);border-radius:14px;padding:22px 22px 34px;text-align:center;position:relative}
-.offer::before,.offer::after{content:"";position:absolute;top:96px;width:22px;height:22px;border-radius:50%;background:#fff;border:1px solid var(--line)}
-.offer::before{left:-12px;clip-path:inset(0 0 0 50%)}
-.offer::after{right:-12px;clip-path:inset(0 50% 0 0)}
-.offer__logo{display:block;text-align:left;margin-bottom:12px}
-.offer__logo img{height:22px;width:auto}
-.offer__amt{display:block;background:var(--orange-grad);background-size:220% auto;color:#fff;font-family:var(--head);font-weight:700;font-size:24px;border-radius:10px;padding:9px 12px;margin-bottom:22px}
-.offer h3{font-weight:700;font-size:21px;margin-bottom:16px}
-.offer p{font-size:13px;color:var(--muted);line-height:1.7;max-width:300px;margin:0 auto 28px}
 
 /* ---------- why trust ---------- */
 .trust{position:relative;background:var(--navy);margin-top:120px}
@@ -415,12 +403,6 @@ body.home{--pill-h:92px}
 .qwho b{display:block;font-family:var(--head);color:var(--ink);font-weight:600;font-size:16px}
 .qwho small{font-size:12px;color:var(--muted)}
 
-/* ---------- big watermark band ---------- */
-.wm{position:relative;height:500px;overflow:hidden}
-.wm > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75)}
-.wm::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,0) 55%,rgba(255,255,255,.75) 90%,#fff 100%)}
-.wm__text{position:absolute;left:0;right:0;bottom:-2.6vw;z-index:2;text-align:center;font-family:var(--head);font-weight:800;font-size:clamp(80px,15.6vw,380px);line-height:1;letter-spacing:-.045em;background:linear-gradient(180deg,#ffcfa8 0%,#fde6d4 50%,#fffaf6 100%);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;user-select:none;pointer-events:none}
-.wm--short{height:420px}
 
 /* ---------- contact block (home) ---------- */
 .reach{padding-top:84px}
@@ -475,11 +457,6 @@ body.home{--pill-h:92px}
 .qa .ans{margin:0 24px;border-top:1px solid var(--line);padding:18px 0 24px;font-size:14px;color:var(--muted);line-height:1.8}
 
 /* ---------- brand strip ---------- */
-.brands{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.brands span{display:flex;align-items:center;justify-content:center;height:130px;border-right:1px solid var(--line);font-family:var(--head);font-weight:800;font-size:24px;letter-spacing:-.02em;color:#a9b3c4;gap:10px;transition:color .3s}
-.brands span:last-child{border-right:0}
-.brands span:hover{color:var(--ink)}
-.brands svg{width:26px;height:26px}
 
 /* ---------- footer ---------- */
 .footer{background:#1a1c1f;color:#c9d3e6;padding-top:80px;font-size:14px}
@@ -531,7 +508,6 @@ body.home{--pill-h:92px}
 .pcards--values .pcard:nth-child(2){margin-top:-40px}
 .pcards--values .tag{margin-bottom:22px}
 .pcards--values h3{font-size:21px;margin-bottom:6px}
-.wm--under{margin-top:-90px}
 
 /* trust split (service pages) */
 .tsplit{display:grid;grid-template-columns:460px 1fr;gap:70px;align-items:center}
@@ -709,13 +685,12 @@ body.home{--pill-h:92px}
   .about__body{padding:30px 0 0}
   .about__body .head h2{font-size:34px}
   .stats-boxes{justify-content:flex-start;margin-top:30px}
-  .svc-grid,.offer-grid{grid-template-columns:1fr 1fr}
+  .svc-grid{grid-template-columns:1fr 1fr}
   .panel{min-height:0;display:block}
   .panel > img{position:relative;height:320px}
   .panel__card,.panel--left .panel__card{margin:0;flex-direction:column}
   .panel__box,.panel--left .panel__box{width:auto;border-radius:0;padding:36px 28px}
   .panel__tab,.panel--left .panel__tab{display:none}
-  .offers__head{grid-template-columns:1fr;gap:0}
   .trust__img{position:relative;width:100%;height:320px}
   .trust__body{margin:0;padding:70px 24px 150px}
   .trust__cols{flex-direction:column;gap:30px}
@@ -734,8 +709,6 @@ body.home{--pill-h:92px}
   .reach__card{grid-template-columns:1fr;gap:30px}
   .reach__card .img{height:280px}
   .form-sm{padding:0}
-  .brands{grid-template-columns:repeat(3,1fr)}
-  .brands span{border-bottom:1px solid var(--line);height:100px;font-size:20px}
   .footer__top{flex-direction:column;align-items:flex-start}
   .footer__cta{flex-direction:column;align-items:flex-start;gap:16px}
   .footer__cta h4{text-align:left}
@@ -746,7 +719,6 @@ body.home{--pill-h:92px}
   .pcards{grid-template-columns:1fr 1fr}
   .pcards--values{grid-template-columns:1fr}
   .pcards--values .pcard:nth-child(2){margin-top:0}
-  .wm{height:300px}
   .tsplit{grid-template-columns:1fr;gap:40px}
   .tsplit .img{height:380px}
   .tsplit h2{font-size:34px}
@@ -780,17 +752,14 @@ body.home{--pill-h:92px}
   .container{padding-left:18px;padding-right:18px}
   .hero h1{font-size:38px}
   .sec-title,.sec-title--sm{font-size:30px}
-  .band__strip,.svc-grid,.offer-grid,.steps,.pcards,.gallery,.fgrid{grid-template-columns:1fr}
+  .band__strip,.svc-grid,.steps,.pcards,.gallery,.fgrid{grid-template-columns:1fr}
   .team__tiles{gap:12px}
-  .brands span{font-size:16px;height:84px}
-  .brands svg{display:none}
   .feat-row{grid-template-columns:1fr}
   .slide{flex-basis:90%;height:340px}
   .tcard{flex-basis:90%}
   .tcard p,.qslide p{font-size:17px}
   .qcard{padding:30px 24px}
   .qcard__foot{flex-direction:column;align-items:flex-start}
-  .brands{grid-template-columns:repeat(2,1fr)}
   .cform{padding:30px 20px}
   .svc-pick{grid-template-columns:repeat(2,1fr)}
   .career__card{padding:30px 24px}
@@ -803,22 +772,15 @@ body.home{--pill-h:92px}
 /* =====================================================================
    MOTION — all of it is switched off for people who prefer reduced motion
    ===================================================================== */
-@keyframes ctaFlow{0%{background-position:0% 50%}100%{background-position:220% 50%}}
 @keyframes riseIn{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
 @keyframes kenBurns{from{transform:scale(1.06)}to{transform:scale(1)}}
 @keyframes ring{0%{box-shadow:0 0 0 0 rgba(237,113,43,.55)}70%{box-shadow:0 0 0 16px rgba(237,113,43,0)}100%{box-shadow:0 0 0 0 rgba(237,113,43,0)}}
-@keyframes ringWhite{0%{box-shadow:0 0 0 0 rgba(255,255,255,.45)}70%{box-shadow:0 0 0 12px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
-@keyframes spin{to{transform:rotate(360deg)}}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-@keyframes marquee{to{transform:translateX(-50%)}}
-@keyframes sheen{0%{background-position:-200% 0}100%{background-position:200% 0}}
-@keyframes dotPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
 
 /* scroll progress */
 .progress{position:fixed;left:0;top:0;height:3px;width:100%;z-index:200;transform-origin:0 50%;transform:scaleX(0);background:var(--orange-grad);background-size:220% auto;pointer-events:none}
 
 /* hero entrance + zoom (snappier) */
-.hero__bg img{animation:kenBurns 1.7s cubic-bezier(.2,.6,.2,1) both;will-change:transform}
 .hero .container > *{opacity:0;animation:riseIn .34s cubic-bezier(.2,.8,.2,1) forwards}
 .hero .container > :nth-child(1){animation-delay:.02s}
 .hero .container > :nth-child(2){animation-delay:.06s}
@@ -851,8 +813,8 @@ body.home{--pill-h:92px}
 .svc-card:hover .icon-circle,.pcard:hover .icon-circle,.promise:hover .icon-circle,.step:hover .icon-circle{transform:rotate(-15deg) scale(1.1)}
 .svc-card h3::after{transition:width .5s cubic-bezier(.2,.7,.2,1)}
 .svc-card:hover h3::after{width:100%}
-.step,.pcard,.promise,.offer,.qa,.loc,.gitem,.tcard{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s,border-color .3s}
-.step:hover,.pcard:hover,.promise:hover,.offer:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(43,46,51,.12);border-color:#f3d2bb}
+.step,.pcard,.promise,.qa,.loc,.gitem,.tcard{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s,border-color .3s}
+.step:hover,.pcard:hover,.promise:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(43,46,51,.12);border-color:#f3d2bb}
 .tcard:hover{transform:translateY(-6px);background:rgba(255,255,255,.1)}
 .call-pill i{animation:ring 1.8s ease-out infinite}
 
@@ -865,20 +827,6 @@ body.home{--pill-h:92px}
 .stat-box--red{animation:bob 4s 1s ease-in-out infinite}
 .adv__badge{animation:bob 3.4s ease-in-out infinite}
 .ready__card::after{animation:bob 4.6s ease-in-out infinite}
-
-/* watermark letters: drifting sheen + parallax (app.js sets --py) */
-.wm__text{background:linear-gradient(100deg,#ffd4b2 0%,#ffe6d3 25%,#ffd9bd 50%,#ffe9d9 75%,#ffd4b2 100%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;animation:sheen 60s linear infinite;transform:translateY(var(--py,0px));will-change:transform}
-.wm > img{transform:scale(1.12) translateY(var(--iy,0px));will-change:transform}
-
-/* hero parallax */
-.hero__bg{transform:translateY(var(--hy,0px));will-change:transform}
-
-/* brand marquee */
-.brands{display:block;overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
-.brands__track{display:flex;width:max-content;animation:marquee 20s linear infinite}
-.brands:hover .brands__track{animation-play-state:paused}
-.brands span{width:260px;flex-shrink:0;border-bottom:0 !important;height:130px}
-@media (max-width:980px){.brands span{width:200px;height:100px}}
 
 /* counters */
 [data-count]{font-variant-numeric:tabular-nums}
@@ -896,7 +844,7 @@ body.home{--pill-h:92px}
   *,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}
   .rv,.hero .container > *{opacity:1 !important;transform:none !important}
   .rv-img::after{display:none !important}
-  .rv-img img,.wm > img,.wm__text,.hero__bg{transform:none !important}
+  .rv-img img{transform:none !important}
   .progress{display:none}
 }
 
@@ -961,7 +909,6 @@ body.home{--pill-h:92px}
 .cover__img img{object-position:50% 50%}
 
 /* services pages: watermark straight into content */
-.wm--under + *{margin-top:0}
 .phero + .section{padding-top:30px}
 .stack-section{padding-bottom:70px}
 .steps-section{padding-top:60px;padding-bottom:40px}
@@ -980,8 +927,6 @@ body.home{--pill-h:92px}
 }
 
 /* watermark: a touch stronger and lifted so it reads above the content below */
-.wm__text{bottom:.4vw;background-image:linear-gradient(100deg,#ffc08f 0%,#ffd9bd 25%,#ffc9a0 50%,#ffdcc4 75%,#ffc08f 100%)}
-.reach .wm__text{bottom:2.2vw}
 /* stacked service cards: tidy height so text isn't floating in space */
 .scard{min-height:0;gap:44px}
 .scard .img{min-height:0;height:380px}
@@ -1039,16 +984,6 @@ body.home{--pill-h:92px}
 .band__strip{padding-left:var(--gut)}
 .reach__card .img img{object-position:50% 50%}
 
-/* hero photo: zoomed out so the whole van shows (desktop); mobile keeps the full-bleed crop */
-@media (min-width:981px){
-  .hero__bg{background:var(--navy)}
-  .hero__bg img{position:absolute;right:0;bottom:0;top:auto;left:auto;width:auto;max-width:none;height:calc(100% - 70px);object-fit:cover;
-    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%),linear-gradient(180deg,transparent 0,#000 14%);
-    -webkit-mask-composite:source-in;
-    mask-image:linear-gradient(90deg,transparent 0,#000 30%),linear-gradient(180deg,transparent 0,#000 14%);
-    mask-composite:intersect}
-}
-
 /* about: heading lines up with the paragraph and bullets below it */
 .about__body .head{padding-left:0}
 .about__body .head h2{max-width:640px}
@@ -1065,14 +1000,6 @@ body.home{--pill-h:92px}
 @media (max-width:980px){
   .band__strip{padding:28px 24px}
 }
-
-/* ===== watermark lettering: static, white-to-orange, sits flush on the photo's bottom edge ===== */
-.wm::after{display:none}
-.wm__text,.reach .wm__text{animation:none !important;transform:none !important;will-change:auto;
-  font-size:clamp(80px,19vw,470px);
-  bottom:-.165em;
-  background:linear-gradient(180deg,#ffbf8f 12%,#ffe2cc 52%,#ffffff 84%);
-  -webkit-background-clip:text;background-clip:text;color:transparent}
 
 /* contact bar sits under the photo so it never covers the watermark lettering */
 .reach__panel{margin-top:40px}
@@ -1215,15 +1142,14 @@ body.home{--pill-h:92px}
 
 /* ===== motion: lively but tasteful ===== */
 /* banners: logo strip and flowing gradients move with energy */
-.brands__track{animation-duration:32s}
 .band__strip,.adv__strip,.btn--red{animation-duration:14s}
 .std-box,.stat-box--red{animation-duration:12s}
 .progress{animation-duration:5s}
 .band .feat:nth-child(n) .icon-circle{animation-duration:2.4s}
 
 /* cards react quickly and with a little life on hover */
-.svc-card,.pcard,.promise,.step,.offer,.qa,.loc,.gitem,.tcard,.slide,.panel__card{transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s,border-color .25s}
-.svc-card:hover,.pcard:hover,.promise:hover,.step:hover,.offer:hover{transform:translateY(-6px)}
+.svc-card,.pcard,.promise,.step,.qa,.loc,.gitem,.tcard,.slide,.panel__card{transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s,border-color .25s}
+.svc-card:hover,.pcard:hover,.promise:hover,.step:hover{transform:translateY(-6px)}
 .svc-card:hover .icon-circle,.pcard:hover .icon-circle,.promise:hover .icon-circle,.step:hover .icon-circle{transform:rotate(-12deg) scale(1.1)}
 .btn{transition:transform .18s cubic-bezier(.2,.8,.2,1),box-shadow .25s ease,filter .25s ease}
 .btn:hover i{transition:transform .25s ease}
