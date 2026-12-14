@@ -1,10 +1,3 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
-  <!-- halftone dot fade on the upper-left, echoing the logo -->
-  <g fill="#9a9a9b">
-    <circle cx="6" cy="9" r="1"/><circle cx="11" cy="7" r="1.1"/><circle cx="16" cy="6" r="1"/>
-    <circle cx="5" cy="14" r="1.1"/><circle cx="10" cy="12" r="1.3"/><circle cx="15" cy="11" r="1.1"/>
-    <circle cx="4" cy="19" r="1"/><circle cx="8" cy="17" r="1.2"/><circle cx="6" cy="24" r="1"/>
-  </g>
-  <!-- the O ring -->
-  <circle cx="26" cy="24" r="15" stroke="#ed712b" stroke-width="7"/>
+  <circle cx="24" cy="24" r="16" stroke="#ed712b" stroke-width="7"/>
 </svg>
