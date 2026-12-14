@@ -61,10 +61,11 @@ ul{margin:0;padding:0;list-style:none}
 .dots--light li{color:#fff}
 
 .btn{display:inline-flex;align-items:center;gap:18px;border-radius:12px;padding:6px 6px 6px 24px;font-family:var(--body);font-weight:500;font-size:14.5px;line-height:1;white-space:nowrap;border:0;cursor:pointer;transition:transform .2s ease,box-shadow .3s ease,filter .3s ease}
-.btn i{width:36px;height:36px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;transition:transform .3s ease}
+.btn i{width:36px;height:36px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;overflow:hidden}
 .btn i svg{width:15px;height:15px}
 .btn:hover{transform:translateY(-2px);filter:brightness(1.07)}
-.btn:hover i{transform:rotate(-45deg)}
+.btn:hover i svg:has(> path[d^="M5 12h14"]){animation:arrowThrough .55s cubic-bezier(.5,0,.2,1)}
+@keyframes arrowThrough{0%{transform:translateX(0);opacity:1}45%{transform:translateX(160%);opacity:0}46%{transform:translateX(-160%);opacity:0}100%{transform:translateX(0);opacity:1}}
 .btn--blue{background:var(--blue);color:#fff;box-shadow:0 10px 24px rgba(43,46,51,.25)}
 .btn--blue i{background:var(--orange-grad);background-size:220% auto;color:#fff}
 .btn--red{background:var(--red);color:#fff;box-shadow:0 6px 16px rgba(43,46,51,.14)}
@@ -206,8 +207,8 @@ body.home{--pill-h:92px}
 .hero__trust svg{width:17px;height:17px;color:var(--red)}
 /* --- media column --- */
 .hero__media{position:relative;opacity:0;animation:riseIn .36s .12s cubic-bezier(.2,.8,.2,1) both}
-.hero__ring{position:absolute;z-index:0;top:-104px;right:-18px;width:132px;height:132px;pointer-events:none;
-  background:url(img/ring.svg) no-repeat center/contain;opacity:.42}
+.hero__ring{position:absolute;z-index:0;top:-128px;right:-46px;width:190px;height:190px;pointer-events:none;
+  background:url(img/logo-ring.svg) no-repeat center/contain;opacity:.5}
 .hero__frame{position:relative;z-index:1;border-radius:22px;overflow:hidden;aspect-ratio:4/5;
   box-shadow:0 34px 70px rgba(43,46,51,.2);border:6px solid #fff}
 .hero__frame img{width:100%;height:100%;object-fit:cover;animation:kenBurns 6s ease-out both}
@@ -226,7 +227,7 @@ body.home{--pill-h:92px}
   .hero__trust{border-top:0;padding-top:0}
   .hero__media{max-width:440px;margin:0 auto}
   .hero__frame{aspect-ratio:16/12}
-  .hero__ring{width:170px;height:170px;top:-40px;right:-30px}
+  .hero__ring{width:180px;height:180px;top:-60px;right:-50px}
 }
 @media (max-width:620px){
   .hero h1{font-size:40px}
@@ -306,7 +307,7 @@ body.home{--pill-h:92px}
 .panel__box p{font-size:13.5px;margin-bottom:18px}
 .panel__box .dots{margin-bottom:56px}
 .panel__box .btn{margin-top:auto}
-.panel__tab{width:54px;border-radius:0 14px 14px 0;background:var(--red);color:#fff;display:flex;flex-direction:column;align-items:center;gap:18px;padding:20px 0;margin-top:-30px}
+.panel__tab{width:54px;border-radius:0 14px 14px 0;background:var(--red);color:#fff;display:flex;flex-direction:column;align-items:center;gap:18px;padding:20px 0}
 .panel--left .panel__tab{background:var(--navy);border-radius:14px 0 0 14px}
 .panel__tab svg{width:22px;height:22px;flex-shrink:0}
 .panel__tab span{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--head);font-weight:600;font-size:16px;letter-spacing:.02em;white-space:nowrap;line-height:1}
@@ -962,7 +963,7 @@ body.home{--pill-h:92px}
 .promises-intro + .about{padding-top:70px}
 /* concentric ring watermark behind the section (like the reference) */
 .ring-wm{position:absolute;z-index:0;top:-40px;left:50%;transform:translateX(-50%);width:920px;height:920px;pointer-events:none;
-  background:url(img/hero-rings.svg) no-repeat center/contain;opacity:.05}
+  background:url(img/logo-ring.svg) no-repeat center/contain;opacity:.06}
 /* centered letter-spaced eyebrow with flanking rule */
 .eyebrow-c{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--head);font-weight:700;font-size:12.5px;
   letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:20px}
@@ -1007,15 +1008,15 @@ body.home{--pill-h:92px}
 /* ---------- logo-motif watermark (subtle, site-wide) ---------- */
 .motif{position:relative;overflow:hidden}
 .motif::before{content:"";position:absolute;z-index:0;width:340px;height:340px;
-  background:url(img/ring.svg) no-repeat center/contain;pointer-events:none}
+  background:url(img/logo-ring.svg) no-repeat center/contain;pointer-events:none}
 .motif > *{position:relative;z-index:1}
 /* placement + opacity variants — fully inside the section so the circle isn't clipped */
-.motif--tr::before{top:48px;right:56px;opacity:.07}
-.motif--tl::before{top:48px;left:56px;opacity:.06}
-.motif--br::before{bottom:48px;right:56px;opacity:.06}
-.motif--bl::before{bottom:48px;left:56px;opacity:.06}
+.motif--tr::before{top:48px;right:56px;opacity:.1}
+.motif--tl::before{top:48px;left:56px;opacity:.09}
+.motif--br::before{bottom:48px;right:56px;opacity:.09}
+.motif--bl::before{bottom:48px;left:56px;opacity:.09}
 /* on dark sections the dots/ring read lighter */
-.motif--dark::before{opacity:.08;filter:brightness(1.6)}
+.motif--dark::before{opacity:.11;filter:brightness(1.6)}
 @media (max-width:760px){.motif::before{width:420px;height:420px}}
 
 /* ---------- shared brand texture (echoes the logo halftone) ---------- */
@@ -1152,7 +1153,6 @@ body.home{--pill-h:92px}
 .svc-card:hover,.pcard:hover,.promise:hover,.step:hover{transform:translateY(-6px)}
 .svc-card:hover .icon-circle,.pcard:hover .icon-circle,.promise:hover .icon-circle,.step:hover .icon-circle{transform:rotate(-12deg) scale(1.1)}
 .btn{transition:transform .18s cubic-bezier(.2,.8,.2,1),box-shadow .25s ease,filter .25s ease}
-.btn:hover i{transition:transform .25s ease}
 /* stat boxes gently float again, a touch faster */
 .stat-box{animation:bob 3.4s ease-in-out infinite}
 .stat-box--red{animation:bob 3.4s .8s ease-in-out infinite}
