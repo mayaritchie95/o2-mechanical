@@ -170,12 +170,12 @@
         // hand transform back to hover/tilt effects once the entrance is done
         setTimeout(function () { el.classList.remove('rv', 'in', 'rv-img', 'rv--zoom', 'rv--left', 'rv--right'); el.style.removeProperty('--d'); }, 750 + (parseFloat(el.style.getPropertyValue('--d')) || 0) * 1000);
       });
-    }, { threshold: 0.04, rootMargin: '0px 0px 40px 0px' });
+    }, { threshold: 0.04, rootMargin: '0px 0px 220px 0px' });
 
     function tag(el, extra) {
       if (el.classList.contains('rv') || el.closest('.hero')) return;
       var sibs = Array.prototype.filter.call(el.parentNode.children, function (c) { return c.matches && c.classList.contains('rv'); });
-      el.style.setProperty('--d', Math.min(sibs.length, 5) * 0.03 + 's');
+      el.style.setProperty('--d', Math.min(sibs.length, 4) * 0.02 + 's');
       el.classList.add('rv');
       if (extra) el.classList.add(extra);
       io.observe(el);
