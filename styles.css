@@ -1009,15 +1009,15 @@ body.home{--pill-h:92px}
 /* ---------- logo-motif watermark (subtle, site-wide) ---------- */
 .motif{position:relative;overflow:clip}
 .motif::before{content:"";position:absolute;z-index:0;width:680px;height:680px;
-  background:url(img/logo-ring.svg) no-repeat center/contain;pointer-events:none}
+  background:url(img/logo-ring-light.svg) no-repeat center/contain;pointer-events:none}
 .motif > *{position:relative;z-index:1}
 /* placement: ring centred on the section corner, so only a quarter shows */
-.motif--tr::before{top:0;right:0;transform:translate(45%,-54%);opacity:.1}
-.motif--tl::before{top:0;left:0;transform:translate(-55%,-54%);opacity:.1}
-.motif--br::before{bottom:0;right:0;transform:translate(45%,46%);opacity:.1}
-.motif--bl::before{bottom:0;left:0;transform:translate(-55%,46%);opacity:.1}
-/* on dark sections the dots/ring read lighter */
-.motif--dark::before{opacity:.11;filter:brightness(1.6)}
+.motif--tr::before{top:0;right:0;transform:translate(45%,-54%)}
+.motif--tl::before{top:0;left:0;transform:translate(-55%,-54%)}
+.motif--br::before{bottom:0;right:0;transform:translate(45%,46%)}
+.motif--bl::before{bottom:0;left:0;transform:translate(-55%,46%)}
+/* dark sections: orange ring + white dots, no colour-shifting filter */
+.motif--dark::before{background-image:url(img/logo-ring-dark.svg)}
 @media (max-width:760px){.motif::before{width:460px;height:460px}}
 
 /* ---------- shared brand texture (echoes the logo halftone) ---------- */
