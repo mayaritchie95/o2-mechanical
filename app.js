@@ -100,6 +100,7 @@
 
   /* ---- stacked service cards: shrink slightly as the next one covers them ---- */
   function wireStack() {
+    return; /* scroll-driven shrink removed: it jittered against sticky scrolling */
     var cards = $$('.scard');
     if (!cards.length || !window.matchMedia('(min-width: 981px)').matches) return;
     function update() {

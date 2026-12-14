@@ -187,7 +187,7 @@ body.home{--pill-h:92px}
 .hero::before{content:"";position:absolute;top:-10%;right:-8%;width:60%;height:120%;z-index:0;pointer-events:none;
   background:radial-gradient(closest-side,rgba(237,113,43,.09),transparent 72%)}
 .hero__grid{position:relative;z-index:1;display:grid;grid-template-columns:1.02fr 1fr;gap:64px;align-items:center;
-  padding-top:168px;padding-bottom:104px}
+  padding-top:120px;padding-bottom:72px}
 /* --- text column --- */
 .hero__text{max-width:600px}
 .hero__eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:13px;
@@ -209,7 +209,7 @@ body.home{--pill-h:92px}
 .hero__media{position:relative;opacity:0;animation:riseIn .36s .12s cubic-bezier(.2,.8,.2,1) both}
 .hero__ring{position:absolute;z-index:0;top:64%;right:0;width:520px;height:520px;pointer-events:none;
   background:url(img/logo-ring.svg) no-repeat center/contain;opacity:.42;transform:translate(45%,-54%)}
-.hero__frame{position:relative;z-index:1;border-radius:22px;overflow:hidden;aspect-ratio:4/5;
+.hero__frame{position:relative;z-index:1;border-radius:22px;overflow:hidden;aspect-ratio:1/1;
   box-shadow:0 34px 70px rgba(43,46,51,.2);border:6px solid #fff}
 .hero__frame img{width:100%;height:100%;object-fit:cover;animation:kenBurns 6s ease-out both}
 .hero__badge{position:absolute;z-index:2;left:-26px;bottom:38px;display:flex;align-items:center;gap:12px;
@@ -220,7 +220,7 @@ body.home{--pill-h:92px}
 .hero__badge b{display:block;font-family:var(--head);font-weight:700;font-size:15px;color:var(--ink);line-height:1.2}
 .hero__badge small{display:block;font-size:12px;color:var(--muted)}
 @media (max-width:960px){
-  .hero__grid{grid-template-columns:1fr;gap:44px;padding-top:150px;padding-bottom:70px;text-align:center}
+  .hero__grid{grid-template-columns:1fr;gap:44px;padding-top:112px;padding-bottom:64px;text-align:center}
   .hero__text{max-width:680px;margin:0 auto}
   .hero__lead{margin-left:auto;margin-right:auto}
   .hero__cta,.hero__trust{justify-content:center}
@@ -239,7 +239,9 @@ body.home{--pill-h:92px}
 
 /* feature band (blue strip bleeding right) */
 /* feature band: calm light strip, no flowing glow */
-.band{position:relative;margin-top:-1px;background:var(--soft);border-bottom:1px solid var(--line)}
+.band{position:relative;margin-top:-1px;background:var(--orange-grad);background-size:220% auto}
+.band .feat{border-right-color:rgba(255,255,255,.35)}
+.band .feat span{color:#fff}
 .band__strip{max-width:1240px;margin:0 auto;background:transparent;padding:30px 40px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
 .band__strip::before,.band__badge{display:none}
 .feat{display:flex;align-items:center;gap:15px;padding:4px 28px;border-right:1px solid var(--line)}
@@ -492,7 +494,7 @@ body.home{--pill-h:92px}
 .to-top svg{width:18px;height:18px}
 
 /* ---------- inner page hero (centered on soft bg) ---------- */
-.phero{background:linear-gradient(180deg,var(--soft) 0%,#fff 80%);padding:160px 0 0;text-align:center}
+.phero{background:linear-gradient(180deg,var(--soft) 0%,#fff 80%);padding:128px 0 0;text-align:center}
 .phero h1{font-weight:800;font-size:48px;line-height:1.15;max-width:820px;margin:0 auto 18px}
 .phero p{max-width:620px;margin:0 auto;font-size:15px;color:var(--ink)}
 .reveal-text .w{color:#d6d1ca;transition:color .4s}
@@ -550,7 +552,7 @@ body.home{--pill-h:92px}
 .gitem span{position:absolute;left:14px;bottom:14px;background:var(--blue);color:#fff;font-size:12.5px;font-weight:500;padding:7px 14px;border-radius:10px}
 
 /* ---------- about page ---------- */
-.about-hero{background:linear-gradient(180deg,var(--soft) 0%,#fff 100%);padding:160px 0 0;text-align:center}
+.about-hero{background:linear-gradient(180deg,var(--soft) 0%,#fff 100%);padding:128px 0 0;text-align:center}
 .about-hero h1{font-weight:700;font-size:40px;line-height:1.35;max-width:820px;margin:0 auto 46px}
 .about-hero .wide{border-radius:var(--radius);overflow:hidden;height:420px}
 .about-hero .wide img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
@@ -612,7 +614,7 @@ body.home{--pill-h:92px}
 /* ---------- contact page ---------- */
 .chero{background:radial-gradient(circle at 12% 20%,rgba(237,113,43,.35),transparent 45%),linear-gradient(90deg,#363a41 0%,var(--navy) 60%,#202327 100%);position:relative;overflow:hidden;margin-top:0}
 .chero .container{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:470px}
-.chero__txt{padding:140px 0 70px}
+.chero__txt{padding:120px 0 70px}
 .chero h1{color:#fff;font-size:58px;font-weight:800;margin:46px 0 14px}
 .chero p{color:#e5edfa;max-width:470px;font-size:15px}
 .chero__img{align-self:stretch;position:relative;margin-right:calc((100vw - 1200px) / -2 - 24px)}
@@ -1105,7 +1107,7 @@ body.home{--pill-h:92px}
 }
 
 /* ---------- legal pages ---------- */
-.legal{padding:160px 0 100px;background:linear-gradient(180deg,var(--soft) 0%,#fff 220px)}
+.legal{padding:128px 0 100px;background:linear-gradient(180deg,var(--soft) 0%,#fff 220px)}
 .legal h1{font-weight:800;font-size:44px;line-height:1.1;margin:14px 0 18px;max-width:800px}
 .legal__intro{font-size:16px;color:var(--ink);max-width:720px;margin-bottom:10px}
 .legal__updated{font-size:13px;color:var(--muted);margin-bottom:40px}
@@ -1158,3 +1160,73 @@ body.home{--pill-h:92px}
 .stat-box{animation:bob 3.4s ease-in-out infinite}
 .stat-box--red{animation:bob 3.4s .8s ease-in-out infinite}
 .tilt{transform:none}
+
+/* orange trust strip under the hero: four evenly spread, centred items */
+.band__strip{max-width:1200px;margin:0 auto;padding:30px 24px;grid-template-columns:repeat(4,1fr)}
+.band .feat{justify-content:center;text-align:center;padding:2px 16px}
+.band .feat:first-child{padding-left:16px}
+.band .feat span{font-size:15px}
+@media (max-width:980px){
+  .band__strip{grid-template-columns:repeat(2,1fr);gap:18px 0}
+  .band .feat:nth-child(2){border-right:0}
+}
+
+/* ===== quote forms: make them stand out ===== */
+/* home: dark card with an orange glow, white fields, orange submit */
+.reach__bar{background:#202327;border-radius:18px 18px 0 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.reach__card{background:radial-gradient(circle at 92% 6%,rgba(237,113,43,.3),transparent 45%),linear-gradient(135deg,#363a41 0%,#202327 100%);
+  border:0;border-radius:0 0 18px 18px;padding:28px;box-shadow:0 34px 70px rgba(43,46,51,.28)}
+.form-sm .form-title{color:#fff;font-size:30px;font-weight:700;line-height:1.15;margin-bottom:8px}
+.form-sm .form-sub{color:#cfd4dc;font-size:14px;line-height:1.65;margin-bottom:24px;max-width:440px}
+.reach__card .field input,.reach__card .field select,.reach__card .field textarea{border-color:transparent}
+.reach__card .field input:focus,.reach__card .field select:focus,.reach__card .field textarea:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(237,113,43,.35)}
+.reach__card .field .err{color:#ffb38a}
+.reach__card .form-actions{margin-top:18px}
+.reach__card .form-actions .btn{padding:8px 8px 8px 24px;font-size:15.5px;font-weight:600}
+.reach__card .form-actions .btn i{width:42px;height:42px}
+.reach__card .form-done h3{color:#fff}
+.reach__card .form-done p{color:#cfd4dc}
+@media (max-width:620px){.reach__bar{border-radius:18px 18px 0 0}.reach__card{padding:20px}}
+/* connect page: raised white card with an orange top edge */
+.cform{background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);border-radius:16px;box-shadow:0 30px 70px rgba(43,46,51,.14)}
+.cform .btn--block{font-size:15.5px;font-weight:600;padding:18px 26px}
+
+/* ===== connect form: compact service chips instead of big icon tiles ===== */
+.svc-pick-label{margin:30px 0 12px}
+.svc-pick{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}
+.svc-pick .tile{flex-direction:row;gap:9px;padding:11px 18px 11px 14px;border-radius:999px;background:#fff;font-size:14px;font-weight:500;line-height:1.2;white-space:nowrap;transition:border-color .2s,background .2s,box-shadow .2s}
+.svc-pick .tile::before{content:"";width:16px;height:16px;border-radius:50%;border:1.5px solid #c5c9cf;flex-shrink:0;transition:.2s;
+  background:no-repeat center/10px}
+.svc-pick label:hover .tile{border-color:#f0c6a8}
+.svc-pick input:checked + .tile{border-color:var(--red);background:#fdf0e7;box-shadow:none;color:var(--ink)}
+.svc-pick input:checked + .tile::before{border-color:var(--red);background-color:var(--red);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+.svc-pick input:focus-visible + .tile{outline:2px solid var(--red);outline-offset:2px}
+@media (max-width:980px){.svc-pick{display:flex}}
+@media (max-width:620px){.svc-pick{display:flex}.svc-pick .tile{padding:10px 14px 10px 12px;font-size:13.5px}}
+.cform .fgrid + .field,.cform .fgrid[style] + .field{margin-top:12px}
+
+/* ===== about: service-area block, tighter ===== */
+#coverage .clear__head{margin-bottom:28px}
+.loc--wide{padding:30px 32px 26px}
+.loc--wide h3{margin-bottom:16px}
+.loc--wide .chips{gap:8px}
+.loc--wide .chips span{background:#fff;color:var(--ink);border:1px solid var(--line);padding:8px 16px;font-size:13.5px}
+.loc__more{margin-top:16px;font-size:14px;color:var(--text)}
+.loc__more a{color:var(--red);font-weight:600}
+.loc__more a:hover{text-decoration:underline}
+
+/* ===== about: four value cards in one even row ===== */
+.pcards--values{grid-template-columns:repeat(4,1fr);align-items:stretch;margin-top:40px}
+.pcards--values .pcard:nth-child(2){margin-top:0}
+.pcards--values .pcard{padding:28px 26px 30px}
+.pcards--values .tag{margin-bottom:16px}
+.pcards--values h3{font-size:19px}
+@media (max-width:1100px){.pcards--values{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.pcards--values{grid-template-columns:1fr}}
+/* nine options -> a tidy 3x3 grid of chips (2 columns on phones) */
+.svc-pick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.svc-pick .tile{justify-content:flex-start;width:100%}
+@media (max-width:980px){.svc-pick{display:grid}}
+@media (max-width:620px){.svc-pick{display:grid;grid-template-columns:1fr 1fr;gap:8px}.svc-pick .tile{white-space:normal}}
+.svc-pick .tile{text-align:left}
